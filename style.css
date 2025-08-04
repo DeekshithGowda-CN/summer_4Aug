@@ -43,3 +43,11 @@ body {
   border-left: 5px solid #3498db;
   padding-left: 10px;
 }
+
+.section ul {
+  list-style-type: square;
+  padding-left: 20px;
+  color: #333;
+  line-height: 1.8;
+  font-size: 16px;
+}
